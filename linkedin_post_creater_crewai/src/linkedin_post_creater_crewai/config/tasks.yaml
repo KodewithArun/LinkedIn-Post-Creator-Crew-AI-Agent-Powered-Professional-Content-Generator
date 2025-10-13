@@ -1,0 +1,15 @@
+idea_task:
+  description: "Generate 3 LinkedIn post ideas and hooks about {topic}."
+  expected_output: "3 creative ideas with titles and short summaries."
+  agent: idea_agent
+
+write_task:
+  description: "Based on the best idea, write a LinkedIn post (100–200 words) that sounds natural, authentic, and professional."
+  expected_output: "A well-written post draft."
+  agent: writer_agent
+
+optimize_task:
+  description: "Edit the draft to make it concise, engaging, and add 3–5 relevant hashtags."
+  expected_output: "Final LinkedIn-ready post."
+  agent: optimizer_agent
+  output_file: "output/final_post.txt"
